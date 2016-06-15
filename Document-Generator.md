@@ -20,5 +20,6 @@
 * `generate`
 * `with_context`
 * `save`
+
 ### Other :
 * The context is always charged with the associated profile of the user passed as the constructor's parameter
