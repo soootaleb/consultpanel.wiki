@@ -62,4 +62,4 @@ J'ai créé plusieurs commande pour vous simplifier la vie.
 * `gulp style`: Lance les tâches relatives au style.
 * `gulp media`: Lance les tâches relatives aux médias (fonts & images).
 * `gulp ...`: Vous pouvez remplacer "..." par une tâche bien spécifique si besoin (cf. gulpfile.js)
-* `gulp watch' : Je vous conseil fortement de lancer cette commande avant chaque session de travail. Elle écoute automatiquement les modifications des fichiers, et compile après chaque enregistrement de fichier.
+* `gulp watch` : Je vous conseil fortement de lancer cette commande avant chaque session de travail. Elle écoute automatiquement les modifications des fichiers, et compile après chaque enregistrement de fichier.
