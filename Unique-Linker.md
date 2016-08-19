@@ -1,5 +1,5 @@
 ## Présentation
-L'application Unique Linker permet de créer des liens uniques vers n'importe quel vue.
+L'application Unique Linker permet de créer des liens uniques vers n'importe quelle vue.
 
 Ce wiki est basé sur un exemple fonctionnel sur le repo, une validation d'email.
 Pour cela, un model `DebugValidateEmail`dans `consult_panel` à été créé, il contient un email (`email`) et un bool indiquant s'il à été validé (`is_valid`).
@@ -15,10 +15,10 @@ def debug_generate(request, mail):
     # Sauvegarde
     debug_validate_email.save()
 
-    # Création d'un dict contenant les paramètre à passer à la méthdoe
+    # Création d'un dict contenant les paramètres à passer à la méthode
     params = {"id": debug_validate_email.id}
 
-    # Création de la chaine d'inclusion de la méthode (module/object/method)
+    # Création de la chaine d'inclusion de la méthode (module/object/méthode)
     methode = 'consult_panel.models/DebugValidateEmail/valid'
 
     # Création de l'objet unique
@@ -28,7 +28,7 @@ def debug_generate(request, mail):
     # Récupération de l'URL unique
     url = unique.get_url()
 
-    return HttpResponse('<pre>{}<a href="{}">validater ce mail</a>. </pre>'
+    return HttpResponse('<pre>{}<a href="{}">Valider ce mail</a>. </pre>'
                         .format(unique, url))
 ```
 
@@ -40,7 +40,7 @@ Prenons exemple de la validation de d'e-mail, rendez-vous dans le fichier `consu
 ```python
 @staticmethod
 def valid(**kwargs):
-    id = kwargs.get('id', None) # Récupération de l'idée (envoyé dans les params)
+    id = kwargs.get('id', None) # Récupération de l'id (envoyé dans les params)
 
     # Récupération de l'objet unique
     # L'objet unique est injecté automatiquement dans les kwargs par le linker.
