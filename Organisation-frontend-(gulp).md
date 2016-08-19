@@ -54,6 +54,9 @@ Pour ajouter du style il faudra donc :
 
 
 ## Commandes gulp
+
+Pour tous installer aller dans le dossier `consult_panel` et faire une `npm install` puis un `bower install` (Sélectionner la réponse 1 pour la version de jQuery)
+
 J'ai créé plusieurs commande pour vous simplifier la vie.
 
 * `gulp` : Lance tous les tâches gulp (/!\ c'est long /!\).
