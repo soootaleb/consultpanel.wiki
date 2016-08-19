@@ -66,7 +66,7 @@ def valid(**kwargs):
 
 ## Tester le l'exemple
 
-1. Se rendre sur `cp.dev/u/generate/bross@bross.fr` pour générer un mail non validé puis un lien unique.
+* Se rendre sur `cp.dev/u/generate/bross@bross.fr` pour générer un mail non validé puis un lien unique.
 Un résumé du lien unique s'affiche:
 ```
 Jeton: 67c69564-daea-47ac-87ef-2379f7087487
@@ -77,9 +77,9 @@ Date Creation: 2016-08-19 14:09:46.923298
 Perime: False
 Valider ce mail.
 ```
-2. Cliquer sur "valider ce mail" pour être redirigé vers le lien unique
-3. Ce lien appellera la méthode `valid` et validera l'email `unique.params['id']`
+* Cliquer sur "valider ce mail" pour être redirigé vers le lien unique
+* Ce lien appellera la méthode `valid` et validera l'email `unique.params['id']`
 ```
 bross@bross.fr is now valid and 67c69564-daea-47ac-87ef-2379f7087487 obsolete.
 ```
-4. Vous pouvez aller checker dans les tables `unique_linker_unique` et `consult_panel_dabugvalidateemail` avant et après validation. :) 
+* Vous pouvez aller checker dans les tables `unique_linker_unique` et `consult_panel_dabugvalidateemail` avant et après validation. :)
