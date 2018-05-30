@@ -11,7 +11,7 @@ Pour chaque release, il faudra:
 * Faire une issue pour réfléchir au contenu de la prochaine release ([exemple](https://github.com/Neolium/consultpanel/issues/94))
   * Elle aura obligatoirement le tag 'release discussion'
   * Les débats, discussions, proposition se feront ici.
-  * Lorsque les points clefs auront été défini, ils devront être présenté sous forme de liste dans le premier commentaire de l'issue. Chaque points seront détaillés dans une nouvelle issue, les codes des issues seront mentionnés dans la liste précédemment décrite (une issue par point).
+  * Lorsque les points clefs auront été défini, ils devront être présenté sous forme de liste dans le premier commentaire de l'issue.
 
 * Faire un nouveau projet github ([exemple](https://github.com/Neolium/consultpanel/projects/3)). Il devra contenir toutes les issues qui concernent la version en question.
 
