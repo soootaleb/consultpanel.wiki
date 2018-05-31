@@ -10,7 +10,22 @@ Voici deux outils pratiques pour utiliser git-flow:
 * Le CLI officiel: [git-flow](http://danielkummer.github.io/git-flow-cheatsheet/index.fr_FR.html#setup)
 * Un interface graphique pour git qui supporte git-flow: [sourcetree](http://www.sourcetreeapp.com/) ([tuto](https://medium.com/@budioktaviyans/how-to-make-a-git-flow-using-sourcetree-20ab77fe6813))
 
-# Branches déployées
+# Branches
+
+## Nommage
+
+Nous utiliserons les noms de branches par défault de git-flow (pour la configuration des outils).
+
+| Branche               | Nom            |
+|-----------------------|----------------|
+| Production            | `production`   |
+| Dévelopement          | `developement` |
+| Préfix fonctionnalité | `feature/`     |
+| Préfix livraison      | `release/`     |
+| Préfix hotfix         | `hotfix/`      |
+| Préfix tag de version | `v`            |
+
+## Branches déployées
 
 Ces branches sont automatiquement déployées par AWS lors d'un `push`.
 
