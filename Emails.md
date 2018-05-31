@@ -23,3 +23,5 @@
                                    commit=False))
     >>> connection = mail.get_connection()
     >>> connection.send_messages(messages)
+
+Note: En local settings, les emails sont affichés en console par default. Pour ne pas les afficher, changer le paramètre CONSOLE_MAILER = False dans les settings/local.py
