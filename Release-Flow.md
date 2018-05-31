@@ -15,7 +15,7 @@ Pour chaque release, il faudra:
    * Créer une issue dédiée pour en discuter plus précisément et tracker le point en question.
 
 # 2. Faire un nouveau [projet](https://github.com/Neolium/consultpanel/projects) github ([exemple](https://github.com/Neolium/consultpanel/projects/3)).
-* Il portera le nom de la version ciblée suvant le patern `vMAJOR.MINOR.PATCH` (ex: `v1.1.0`). Dans le nom du projet, le `PATCH` sera toujours `0` parce que tous les hotfix ne seront pas inclus dans les projets. ([plus d'infos](https://github.com/Neolium/consultpanel/wiki/Gitflow))
+* Il portera le nom de la version ciblée suvant le patern `vMAJOR.MINOR.PATCH` (ex: `v1.1.0`). Dans le nom du projet, le `PATCH` sera toujours `0` parce que tous les hotfix ne seront pas inclus dans les projets. ([plus d'infos](Gitflow))
 * Il devra contenir toutes les issues qui concernent la version en question.
 
 # 3. Dévelopement 👨🏿‍💻
@@ -35,4 +35,4 @@ Pour chaque release, il faudra:
 6. Publier le GitHub release draft si ça n'a pas été fait automatiquement.
 7. Recommencé à [Etapes de la release](Etapes de la release) jusqu'à ce qu'on ait des $$$$$$$$.
 
-Plus d'infos sur le gitflow [ici](https://github.com/Neolium/consultpanel/wiki/Gitflow) et [là](http://danielkummer.github.io/git-flow-cheatsheet/index.fr_FR.html#setup).
+Plus d'infos sur le gitflow [ici](Gitflow) et [là](http://danielkummer.github.io/git-flow-cheatsheet/index.fr_FR.html#setup).
