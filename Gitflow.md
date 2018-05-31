@@ -34,3 +34,8 @@ Ces branches sont automatiquement déployées par AWS lors d'un `push`.
 | `master`  | production    | consultpanel.fr     | `prod` |
 | `develop` | developement  | dev.consultpanel.fr | `dev`  |
 
+## Versionning
+
+Nous utilisons le system [semver](https://semver.org/). Voici le patern utilisé pour vos [tags de version](https://github.com/Neolium/consultpanel/tags): `vMAJOR.MINOR.PATCH`
+
+Une branch release sera créée seulement pour des versions `MAJOR` ou `MINOR`. Pour les versions `PATCH` (des modifications urgentes qui ne peuvent pas attendre une nouvelle release), les hotflix seront utilisés.
