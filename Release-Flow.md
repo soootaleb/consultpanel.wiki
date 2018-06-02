@@ -36,3 +36,7 @@ Pour chaque release, il faudra:
 7. Recommencé à [Etapes de la release](Etapes de la release) jusqu'à ce qu'on ait des $$$$$$$$.
 
 Plus d'infos sur le gitflow [ici](Gitflow) et [là](http://git-flow.readthedocs.io/fr/latest/presentation.html).
+
+# 4. Feedback
+
+Eh oui, on oublie pas cette bible qu'est The Lean Startup. Chaque semaine, le draft de release devra être complété afin de boucler la boucle: impressions, retours utilisateurs, état des métriques, etc etc. **Ne pas report les conséquences de nos iterations revient à faire les choses au hasard, nos décisions doivent être prises en fonction de ces retours**
