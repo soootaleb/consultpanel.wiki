@@ -35,4 +35,4 @@ Pour chaque release, il faudra:
 6. Publier le GitHub release draft si ça n'a pas été fait automatiquement.
 7. Recommencé à [Etapes de la release](Etapes de la release) jusqu'à ce qu'on ait des $$$$$$$$.
 
-Plus d'infos sur le gitflow [ici](Gitflow) et [là](http://danielkummer.github.io/git-flow-cheatsheet/index.fr_FR.html#features).
+Plus d'infos sur le gitflow [ici](Gitflow) et [là](http://git-flow.readthedocs.io/fr/latest/presentation.html).
